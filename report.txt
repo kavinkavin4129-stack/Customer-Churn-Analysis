@@ -1,0 +1,11 @@
+Customer Churn Analysis Report
+
+Findings:
+1. Customers with lower login frequency show higher churn.
+2. High support-ticket counts correlate with cancellations.
+3. Short-tenure customers are at greater risk.
+
+Recommendations:
+- Improve onboarding.
+- Increase engagement campaigns.
+- Resolve support issues faster.

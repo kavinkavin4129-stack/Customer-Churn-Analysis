@@ -1,0 +1,11 @@
+CustomerID,Age,Tenure,MonthlyCharges,LoginFrequency,SupportTickets,SubscriptionType,Churn
+1001,25,12,499,20,1,Basic,No
+1002,34,3,799,4,5,Premium,Yes
+1003,29,18,599,15,2,Standard,No
+1004,42,2,999,2,7,Premium,Yes
+1005,31,24,699,18,1,Standard,No
+1006,27,1,499,1,6,Basic,Yes
+1007,36,30,899,22,0,Premium,No
+1008,40,4,599,3,5,Standard,Yes
+1009,23,15,499,17,2,Basic,No
+1010,38,2,799,2,8,Premium,Yes
